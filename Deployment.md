@@ -1,5 +1,7 @@
 ---
 
+## 🚢 Deployment (Page: `Deployment`)
+
 We support two primary deployment strategies: **Docker Compose** for local development/testing, and **Kubernetes** for production resilience.
 
 ### Option A: Docker Compose (Local)
@@ -49,7 +51,7 @@ We provide standard manifests for a scalable deployment.
     ```
 
 3.  **Configure Ingress**
-    This exposes the Dashboard and API on `cross-cloud.io`.
+    This exposes the Dashboard and API on your cluster's IP (or localhost).
     ```bash
     kubectl apply -f k8s/99-ingress.yaml
     ```
@@ -59,7 +61,9 @@ We provide standard manifests for a scalable deployment.
     kubectl get pods -n cc-orch
     ```
 
-#### DNS Setup (Local)
-If testing locally (e.g., Minikube), add this to your `/etc/hosts` (Mac/Linux) or `C:\Windows\System32\drivers\etc\hosts`:
-```text
-127.0.0.1 cross-cloud.io
+#### Accessing the System
+Since we configured a "Catch-All" ingress, you can access the system using your cluster's IP address or localhost.
+
+*   **Minikube**: Run `minikube tunnel` and visit `http://localhost`.
+*   **Docker Desktop**: Visit `http://localhost`.
+*   **Cloud**: Visit the LoadBalancer IP provided by your cloud provider.
