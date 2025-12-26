@@ -27,11 +27,12 @@ npm link
 cc-orch status
 # Run a failover simulation
 npm run example:failover
-
-Mode B: Full Docker Stack (Recommended)
+```
+#### Mode B: Full Docker Stack (Recommended)
 Spin up the Dashboard, API, and all polyglot microservices.
-
-bash
+```bash
 npm run docker:build
 npm run docker:up
-Visit the Dashboard at http://localhost:5173. Login with: admin@cross-cloud.io / password.
+```
+Visit the **Dashboard** at `http://localhost:5173`.
+Login with: `admin@cross-cloud.io` / `password`.
