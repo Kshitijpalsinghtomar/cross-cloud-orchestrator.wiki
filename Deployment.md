@@ -1,6 +1,5 @@
 ---
 
-## 🚢 Deployment (Page: `Deployment`)
 
 We support two primary deployment strategies: **Docker Compose** for local development/testing, and **Kubernetes** for production resilience.
 
